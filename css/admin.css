@@ -1,17 +1,37 @@
+
+.cap-dashboard {
+    max-width: 1200px;
+}
+
 .cap-dashboard table.widefat td,
 .cap-dashboard table.widefat th {
     vertical-align: middle;
+}
+
+.cap-dashboard-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cap-dashboard-links .button {
+    padding: 10px 18px;
+    font-size: 14px;
 }
 
 .cap-product-columns {
     display: flex;
     gap: 24px;
     flex-wrap: wrap;
+    align-items: flex-start;
 }
 
 .cap-product-column {
-    flex: 1 1 300px;
-    min-width: 280px;
+    flex: 1 1 360px;
+    min-width: 320px;
 }
 
 .cap-product-column table.widefat td,
@@ -19,7 +39,24 @@
     vertical-align: top;
 }
 
-.cap-campaign-image {
-    max-width: 100%;
-    height: auto;
+.cap-product-column .button-link-delete {
+    color: #b32d2e;
+}
+
+.cap-campaign-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.cap-campaign-image-thumb {
+    border: 1px solid #ccd0d4;
+    background: #fff;
+    display: block;
+}
+
+.cap-campaign-actions .button {
+    margin-right: 6px;
 }

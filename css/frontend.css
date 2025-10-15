@@ -1,0 +1,29 @@
+
+.client-ad-campaign {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.client-ad-campaign img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.client-ad-campaign .swiper-button-prev,
+.client-ad-campaign .swiper-button-next {
+    color: #fff;
+}
+
+.client-ad-campaign .swiper-pagination-bullet-active {
+    background: #0073aa;
+}
+
+.client-ad-campaign .cap-single-image {
+    position: relative;
+}
+
+.client-ad-campaign .cap-campaign-link {
+    display: block;
+}
