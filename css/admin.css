@@ -1,0 +1,25 @@
+.cap-dashboard table.widefat td,
+.cap-dashboard table.widefat th {
+    vertical-align: middle;
+}
+
+.cap-product-columns {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.cap-product-column {
+    flex: 1 1 300px;
+    min-width: 280px;
+}
+
+.cap-product-column table.widefat td,
+.cap-product-column table.widefat th {
+    vertical-align: top;
+}
+
+.cap-campaign-image {
+    max-width: 100%;
+    height: auto;
+}
